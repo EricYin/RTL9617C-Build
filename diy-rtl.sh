@@ -19,5 +19,5 @@
 #echo 'src-git passwall https://github.com/xiaorouji/openwrt-passwall' >>feeds.conf.default
 
 # Add luci-theme-vantage
-git clone https://github.com/anothaDev/luci-theme-aurora package/luci-theme-aurora
+git clone https://github.com/eamonxg/luci-theme-aurora package/luci-theme-aurora
 
